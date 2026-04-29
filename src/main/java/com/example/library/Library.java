@@ -18,6 +18,7 @@ public class Library {
         return b;
     }
 
+    // This list is sorted by id ascending.
     public List<Book> listBooks() {
         List<Book> list = new ArrayList<>(books.values());
         Collections.sort(list, (a, b) -> Integer.compare(a.getId(), b.getId()));
